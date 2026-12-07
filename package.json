@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.9.1",
-    "tsx": "^4.20.5"
+    "tsx": "^4.23.15"
   },
   "version": "1.0.0",
   "description": "``` npm install npm run dev ```",
